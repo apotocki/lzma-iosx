@@ -1,15 +1,15 @@
 
-## LZMA 5.8.4 for Apple Platforms
+## LZMA 5.8.5 for Apple Platforms
 
-> **liblzma is now available through [otok](https://otok-dev.github.io/)**, which builds it from source on your machine for the platforms of your app: see [Using otok](https://github.com/apotocki/lzma-iosx/blob/master/README.md#using-otok-recommended) in the `master` branch. otok provides the current versions of liblzma; this branch keeps the build scripts of liblzma 5.8.4.
+> **liblzma is now available through [otok](https://otok-dev.github.io/)**, which builds it from source on your machine for the platforms of your app: see [Using otok](https://github.com/apotocki/lzma-iosx/blob/master/README.md#using-otok-recommended) in the `master` branch. otok provides the current versions of liblzma; this branch keeps the build scripts of liblzma 5.8.5.
 
-This branch contains build scripts for producing the liblzma static library packaged as an XCFramework for Apple platforms, based on the **upstream XZ Utils 5.8.4 release**.
+This branch contains build scripts for producing the liblzma static library packaged as an XCFramework for Apple platforms, based on the **upstream XZ Utils 5.8.5 release**.
 
 The XZ Utils source code is fetched from the official upstream repository:
 
 [https://github.com/tukaani-project/xz](https://github.com/tukaani-project/xz)
 
-using the corresponding upstream tag `v5.8.4`.
+using the corresponding upstream tag `v5.8.5`.
 
 ---
 
@@ -68,7 +68,7 @@ The macOS SDK ships `liblzma.tbd` and a set of headers from XZ Utils, but this s
 
 ```bash
 # clone the repository at the required XZ Utils version
-git clone -b 5.8.4 https://github.com/apotocki/lzma-iosx
+git clone -b 5.8.5 https://github.com/apotocki/lzma-iosx
 
 # build libraries
 cd lzma-iosx
@@ -123,10 +123,10 @@ Add the following to your `Podfile`:
 
 ```ruby
 use_frameworks!
-pod 'lzma-iosx', '~> 5.8.4', :source => 'https://github.com/apotocki/cocoapods-specs.git'
+pod 'lzma-iosx', '~> 5.8.5', :source => 'https://github.com/apotocki/cocoapods-specs.git'
 # or pin to a specific tag
-# tags are formatted as <xz_version>.<package_patch>, e.g. 5.8.4.2
-# pod 'lzma-iosx', :git => 'https://github.com/apotocki/lzma-iosx', :tag => '5.8.4.2'
+# tags are formatted as <xz_version>.<package_patch>, e.g. 5.8.5.0
+# pod 'lzma-iosx', :git => 'https://github.com/apotocki/lzma-iosx', :tag => '5.8.5.0'
 ```
 
 New versions are published to the [apotocki/cocoapods-specs](https://github.com/apotocki/cocoapods-specs) spec repo, because CocoaPods Trunk becomes read-only on December 2, 2026; `:source` makes CocoaPods take the pod from there.
@@ -145,7 +145,7 @@ Support is provided via **GitHub Issues**.
 
 When reporting a problem, please include:
 
-* XZ Utils version: 5.8.4
+* XZ Utils version: 5.8.5
 * Target platform(s)
 * Build command and environment details
 
