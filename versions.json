@@ -4,6 +4,7 @@
       "series": "5.8",
       "title": "5.8.x upstream versions",
       "versions": [
+        "5.8.5",
         "5.8.4"
       ]
     },

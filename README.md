@@ -10,13 +10,13 @@ This repository **does not contain XZ Utils source code**. The source code is fe
 
 [https://github.com/tukaani-project/xz](https://github.com/tukaani-project/xz)
 
-using the corresponding upstream tag (for example `v5.8.4`).
+using the corresponding upstream tag (for example `v5.8.5`).
 
 ---
 
 ## Supported XZ Utils Versions
 
-Supported XZ Utils 5.8.x upstream versions: [5.8.4](https://github.com/apotocki/lzma-iosx/tree/5.8.4)
+Supported XZ Utils 5.8.x upstream versions: [5.8.5](https://github.com/apotocki/lzma-iosx/tree/5.8.5), [5.8.4](https://github.com/apotocki/lzma-iosx/tree/5.8.4)
 
 Supported XZ Utils 5.4.x upstream versions: [5.4.5](https://github.com/apotocki/lzma-iosx/tree/5.4.5), [5.4.2](https://github.com/apotocki/lzma-iosx/tree/5.4.2)
 
@@ -26,7 +26,7 @@ Use the appropriate **Git tag or branch** to select the desired XZ Utils version
 ### Versioning Policy
 
 Branches correspond to official XZ Utils versions.
-Tags use the format `<xz_version>.<package_patch>` (e.g. `5.8.4.2`), where `package_patch` is this repository’s packaging/build revision for that upstream version.
+Tags use the format `<xz_version>.<package_patch>` (e.g. `5.8.5.0`), where `package_patch` is this repository’s packaging/build revision for that upstream version.
 
 ---
 
@@ -170,9 +170,9 @@ Add the following to your `Podfile`:
 
 ```ruby
 use_frameworks!
-pod 'lzma-iosx', '~> 5.8.4', :source => 'https://github.com/apotocki/cocoapods-specs.git'
+pod 'lzma-iosx', '~> 5.8.5', :source => 'https://github.com/apotocki/cocoapods-specs.git'
 # or pin to a specific tag
-# pod 'lzma-iosx', :git => 'https://github.com/apotocki/lzma-iosx', :tag => '5.8.4.2'
+# pod 'lzma-iosx', :git => 'https://github.com/apotocki/lzma-iosx', :tag => '5.8.5.0'
 ```
 
 New versions are published to the [apotocki/cocoapods-specs](https://github.com/apotocki/cocoapods-specs) spec repo, because CocoaPods Trunk becomes read-only on December 2, 2026; `:source` makes CocoaPods take the pod from there.
